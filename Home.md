@@ -2,8 +2,9 @@
 
 ## Resources
 
-- Website: [Light Pollution](https://billimarie.github.io/light-pollution)
-- Research: [`research` branch](https://github.com/billimarie/light-pollution/tree/research)
+- [Website](https://billimarie.github.io/light-pollution)
+- [Research](https://github.com/billimarie/light-pollution/tree/research)
+- [Data Sources](https://github.com/billimarie/light-pollution/wiki/Data-Sources)
 
 ## How To Contribute
 
@@ -37,16 +38,77 @@ light-pollution uses the .JSON format for its data
 
 ### 3. Add Your Code (Update the Website)
 
-light-pollution requires SimpleHTTPServer. To check if you have [Python](https://www.python.org/downloads/):
+light-pollution requires npm, gulp, and python.
+
+To check if you have [npm](https://www.npmjs.org):
+
+```
+npm --version
+```
+
+To check if you have [Python](https://www.python.org/downloads/):
 
 ```
 python --version
 ```
 
-Go to the light-pollution repository and view the gh-pages branch ([link](https://github.com/billimarie/light-pollution/tree/gh-pages)).
+#### `master` branch
 
-Spin up a quick server:
+Fetch and update the `master` branch, first:
 
 ```
-python -m SimpleHTTPServer
+git clone https://www.github.com/billimarie/light-pollution.git
+cd light-pollution
+git fetch
+git checkout master
+```
+
+Boot up a simple server in the `/public` directory to see what the site looks like:
+
+```
+cd public
+Python -m SimpleHTTPServer
+```
+
+Navigate to `localhost:8000` in your browser to make sure the site is running.
+
+When you're done updating the code, build out the prosecutor profiles: (Make sure you're in the root. If you're in the public directory: `cd ..`)
+
+```
+gulp handlebars
+```
+
+Then, commit and push:
+
+```
+git add .
+git commit -m "[INSERT YOUR COMMIT MESSAGE HERE (for example: Update index.html: new title)]"
+git push origin master
+```
+
+#### `gh-pages` branch
+
+After you've updated the `master` branch, `cd ..` (change directories) and fetch the `gh-branch`:
+
+```
+git clone https://www.github.com/billimarie/light-pollution.git
+cd light-pollution
+git fetch
+git checkout gh-pages
+```
+
+Now: select all the files inside `\public` from your earlier `master` branch directory. Then, drop them into the new `gh-pages` branch directory.
+
+Boot up the server to double-check your changes:
+
+```
+Python -m SimpleHTTPServer
+```
+
+When you're good, commit and push:
+
+```
+git add .
+git commit -m "[INSERT YOUR COMMIT MESSAGE HERE (for example: Update index.html: new title)]"
+git push origin gh-pages
 ```
