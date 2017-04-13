@@ -18,7 +18,7 @@ While it's awesome to have contributions that hit all the steps, don't worry--yo
 
 Below you'll find instructions and tutorials that will help you get started. Don't hesitate to contact me if you have any questions or need additional help.
 
-### Tutorials
+## Tutorials
 
 How to search for U.S. Prosecutors: [Research Tutorial](#)
 
@@ -26,17 +26,19 @@ For converting research to code: [.JSON Tutorial](#)
 
 How to add your .JSON to the website and test if it works: [Coding Tutorial](#)
 
-### 1. Add Attorney Research
+# 1. Add Attorney Research
 
 Once you've found your research about a U.S. Prosecutor, please submit your findings through the [Light Pollution: Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfXqxGr4FCaH49h_dH9KHfXHUd2SjPFNvynGIxL2tSGJGalbw/viewform?c=0&w=1).
 
 After you click **submit**, your research will be saved in a Google Spreadsheet.
 
-### 2. Convert Research to Code
+# 2. Convert Research to Code
 
 light-pollution uses the .JSON format for its data
 
-### 3. Add Your Code (Update the Website)
+# 3. Add Your Code (Update the Website)
+
+## Requirements
 
 light-pollution requires npm, gulp, and python.
 
@@ -52,63 +54,57 @@ To check if you have [Python](https://www.python.org/downloads/):
 python --version
 ```
 
-#### `master` branch
+## 1. [Fork](https://github.com/billimarie/light-pollution#fork-destination-box) the repository
 
-Fetch and update the `master` branch, first:
+## 2. Clone, fetch, and checkout the `master` branch
 
 ```
-git clone https://www.github.com/billimarie/light-pollution.git
+git clone https://www.github.com/[YOUR-USERNAME-HERE]/light-pollution.git
 cd light-pollution
 git fetch
 git checkout master
 ```
 
-Boot up a simple server in the `/public` directory to see what the site looks like:
+For a detailed overview of the fork/clone GitHub workflow, [view the GitHub tutorial](https://help.github.com/articles/fork-a-repo/).
+
+## 3. Make your own branch and update the code
+
+```
+git branch [YOUR-BRANCH-NAME-HERE]
+git checkout [YOUR-BRANCH-NAME-HERE]
+```
+
+Boot up a server in the `/public` directory, then navigate to `localhost:8000` in your browser.
 
 ```
 cd public
 Python -m SimpleHTTPServer
 ```
 
-Navigate to `localhost:8000` in your browser to make sure the site is running.
+Make changes to the code.
 
-When you're done updating the code, build out the prosecutor profiles: (Make sure you're in the root. If you're in the public directory: `cd ..`)
+## 4.1 If you *DON'T* make changes to the individual prosecutor profiles, skip to [step 5](#5-finished-just-commit-and-push)
+
+## 4.2 If you *DO* make changes to the individual prosecutor profiles, finalize the process with Gulp
+
+HINT: To update individual prosecutor pages, edit the related .handlebars template and .json files. For example: to add new information to an individual Attorney General profile, edit `templates/attorney-general-profile.handlebars` and `public/attorney-general/_attorney-general-config.json`.
+
+When you're finished, run Gulp. Make sure you're in the root, where the `gulpfile.js` is located.
 
 ```
 gulp handlebars
 ```
 
-Then, commit and push:
+## 5. Finished? Just commit and push
 
 ```
 git add .
 git commit -m "[INSERT YOUR COMMIT MESSAGE HERE (for example: Update index.html: new title)]"
-git push origin master
+git push origin [YOUR-BRANCH-NAME-HERE]
 ```
 
-#### `gh-pages` branch
+## 6. Submit a pull request
 
-After you've updated the `master` branch, `cd ..` (change directories) and fetch the `gh-branch`:
+Go to the page of your fork on GitHub: https://www.github.com/[YOUR-USERNAME-HERE]/light-pollution. Select your branch and click the pull request button.
 
-```
-git clone https://www.github.com/billimarie/light-pollution.git
-cd light-pollution
-git fetch
-git checkout gh-pages
-```
-
-Now: select all the files inside `\public` from your earlier `master` branch directory. Then, drop them into the new `gh-pages` branch directory.
-
-Boot up the server to double-check your changes:
-
-```
-Python -m SimpleHTTPServer
-```
-
-When you're good, commit and push:
-
-```
-git add .
-git commit -m "[INSERT YOUR COMMIT MESSAGE HERE (for example: Update index.html: new title)]"
-git push origin gh-pages
-```
+Once accepted, your pull request will be merged with the Github Pages branch (`gh-pages`) and go live on the [website](https://billimarie.github.io/light-pollution).
