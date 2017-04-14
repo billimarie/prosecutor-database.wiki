@@ -2,9 +2,23 @@
 
 Everyone is welcome to submit data. 
 
-Once you've found data regarding a U.S. Prosecutor, please submit your findings through the [Light Pollution: Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfXqxGr4FCaH49h_dH9KHfXHUd2SjPFNvynGIxL2tSGJGalbw/viewform?c=0&w=1).
+## Via Google Form
+
+Did you come across wrong information? Can't find a prosecutor? Want to edit existing prosecutor data? Submit your data through the [Light Pollution: Google Form](https://goo.gl/forms/JG9gYxSIGE7nB6eK2).
+
+<p align="center">
+    <img src="https://github.com/billimarie/light-pollution/blob/master/public/img/light-pollution-submission-animation.gif" width="700px" alt="Light Pollution: Submit data about a U.S. Prosecutor via Google Forms" />
+</p>
 
 After you click `submit`, your research will be saved in a Google Spreadsheet. Shortly thereafter, it will be converted into .JSON files for the website.
+
+(Related: **light-pollution** is [actively seeking help for new data collecting methods](#data-collecting-methods).)
+
+## Edit the .JSON Masterlist
+
+You can also update prosecutor data by directly editing the Masterlist.
+
+View the current masterlist of U.S. Prosecutors here: [prosecutors.JSON](https://github.com/billimarie/light-pollution/blob/master/public/data/prosecutors.json)
 
 # Submit a Suggestion or Solution
 
