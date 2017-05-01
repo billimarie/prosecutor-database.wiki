@@ -4,6 +4,8 @@ A community oversight project, Light Pollution displays information related to n
 
 ## Table of Contents
 
+- [Home](https://github.com/billimarie/light-pollution/wiki/)
 - [Website Development](https://github.com/billimarie/light-pollution/wiki/Website-Development)
-- [Contribute Data, Research, and Suggested Solutions](https://github.com/billimarie/light-pollution/wiki/Contribute-Data,-Research,-and-Suggested-Solutions)
-- [Data Sources](https://github.com/billimarie/light-pollution/wiki/Data-Sources)
+- [Data Collecting Methodology](https://github.com/billimarie/light-pollution/wiki/Data-Collecting-Methodology)
+  * [Contribute Data, Research, and Suggested Solutions](https://github.com/billimarie/light-pollution/wiki/Contribute-Data,-Research,-and-Suggested-Solutions)
+  * [Data Sources](https://github.com/billimarie/light-pollution/wiki/Data-Sources)
