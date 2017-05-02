@@ -1,1 +1,1 @@
-# Data Collection Methodology
+# [Data Collection Methodology](https://github.com/billimarie/light-pollution/wiki/Data-Collecting-Methodology)
