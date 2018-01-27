@@ -1,6 +1,6 @@
 # **Light Pollution** is a database of U.S. prosecutors.
 
-A community oversight project, Light Pollution displays information related to national and local prosecutors (including Attorney Generals (AGs), U.S. Attorneys, District Attorneys (DAs), and Municipal, County, and City Attorneys).
+An open-source, community oversight project, Light Pollution displays information related to national and local prosecutors (including Attorney Generals (AGs), U.S. Attorneys, District Attorneys (DAs), and Municipal, County, and City Attorneys).
 
 ## Table of Contents
 
